@@ -3,3 +3,6 @@
 bin/
 out/
 target/
+
+# Configurações do editor
+.vscode/

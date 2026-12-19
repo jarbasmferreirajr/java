@@ -68,10 +68,10 @@ src/main/
 
 Também é possível compilar e executar pelo terminal. No PowerShell, na pasta raiz do projeto:
 
-```powershell
+````powershell
 javac -encoding UTF-8 -d out (Get-ChildItem -Recurse src\main\java -Filter *.java).FullName
 java -cp out com.sistemabancario.gui.TelaBanco
-```
+````
 
 Para a versão de console, troque a última linha por `java -cp out com.sistemabancario.Main`.
 

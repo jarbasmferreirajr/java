@@ -6,3 +6,12 @@ target/
 
 # Configurações do editor
 .vscode/
+
+# NetBeans: compilação e configurações da máquina
+build/
+dist/
+**/nbproject/private/
+
+# BancoRRW (UFPR): a senha real do MySQL e o conector baixado à parte
+**/bancorrw/dao/DataBase.properties
+**/INTRO - Introdução à Programação (BancoRRW)/lib/
